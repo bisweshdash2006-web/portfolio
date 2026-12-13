@@ -26,15 +26,25 @@ Build a strong professional online presence
 Support internship and full-time career opportunities
 ✨ Features
 ✅ Modern and Professional Design
+
 ✅ Fully Responsive Across Devices
+
 ✅ Dark & Light Mode Support
+
 ✅ Smooth Animations and Transitions
+
 ✅ Interactive User Experience
+
 ✅ Progressive Web App (PWA) Support
+
 ✅ Project Showcase Section
+
 ✅ Certifications Gallery
+
 ✅ Resume Download Option
+
 ✅ Contact Integration
+
 ✅ Mobile-Friendly Navigation
 
 🛠️ Technologies Used
