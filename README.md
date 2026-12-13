@@ -1,9 +1,12 @@
-🚀 Biswesh Dash | Personal Portfolio
+🚀 Biswesh Dash
+| Personal Portfolio
+
 Welcome to my personal portfolio website! This portfolio represents my journey as a Computer Science Engineering student, showcasing my technical skills, projects, certifications, and passion for software development.
 
 Designed with a modern UI, smooth animations, responsive layouts, and Progressive Web App (PWA) capabilities, this portfolio serves as a digital representation of my professional profile and development experience.
 
 🌟 About Me
+
 I am a Computer Science Engineering student at Srinix College of Engineering with a strong interest in Software Development, Web Development, and Problem Solving.
 
 I enjoy transforming ideas into real-world applications by developing user-friendly, responsive, and efficient software solutions. My learning journey includes working with Python, Java, SQL, HTML, CSS, JavaScript, and modern development tools.
