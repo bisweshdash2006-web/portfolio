@@ -4,9 +4,9 @@ A modern, responsive, and editable personal portfolio website built using **HTML
 
 ## Live Demo
 
-Add your GitHub Pages link here:
+My GitHub Pages link here:
 
-`https://YOUR-USERNAME.github.io/YOUR-REPOSITORY-NAME/`
+
 
 ## Features
 
